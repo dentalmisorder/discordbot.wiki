@@ -21,9 +21,7 @@ All code is free to view or fork, so you can check by yourself. Also you can tak
 <p align = center> Have you ever struggled building your new beautiful character which is gonna be in game soon? You want to prepare for new character, right? Well, say no more! We have !materials [character], !talent [character] !level and so much more, it is all stored in compact image and all-in-one place!<p>
 
 ***
-
-![Here should have been a screenshot, guess hosting died](https://user-images.githubusercontent.com/62771181/201447868-064df60f-e7a2-4e52-83c7-ff361a764565.png)
-![Here should have been a screenshot, guess hosting died](https://user-images.githubusercontent.com/62771181/201447819-9df0f262-ac71-4151-acf2-dc66133cbf35.png)
+![stats](https://user-images.githubusercontent.com/62771181/201532593-06c16932-f3e7-44b1-b8fa-d89ffcee5cb5.png)
 ***
 ![image](https://user-images.githubusercontent.com/62771181/201532318-8c3c5b70-cbb5-4068-8c23-a39980de85c9.png)
 
