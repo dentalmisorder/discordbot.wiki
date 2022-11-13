@@ -15,7 +15,7 @@ All code is free to view or fork, so you can check by yourself. Also you can tak
 
 > ### She is the only one current bot on Discord that gives you Welkin Moon for participating in events or as a gift for Enrollment system. Basically, be active - earn real money value game-content. Yes, it is completely FREE, and NO, its NOT bannable (payments thru Razer Gold, official Genshin Impact partners). [NOTE: !enroll is reset every week so you have a chance every week, it is all clear and transparent, we use EremiteRecruitSystem.GetRandomWinner() method to get winner.
 
-<a href="https://docs.google.com/document/d/1kO8hHnboGeMsSsdFOT-LwKPUa2rxmlWIGya-gj65amg/edit#heading=h.71uvhmg6cluw"><img src=https://i.ibb.co/Tq37xNv/home-container-Eremite-eremites-recruit-system-banner-eremite-recruit-system.png></img></a>
+<a href="https://docs.google.com/document/d/1kO8hHnboGeMsSsdFOT-LwKPUa2rxmlWIGya-gj65amg/edit#heading=h.71uvhmg6cluw"><img src=https://github.com/dentalmisorder/discordbot/blob/main/Discord%20Bot/bin/Debug/netcoreapp3.1/eremites_recruit_system/banner_eremite_recruit_system.png></img></a>
 
 ***
 <p align = center> Have you ever struggled building your new beautiful character which is gonna be in game soon? You want to prepare for new character, right? Well, say no more! We have !materials [character], !talent [character] !level and so much more, it is all stored in compact image and all-in-one place!<p>
