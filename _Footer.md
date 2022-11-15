@@ -1,1 +1,1 @@
-sds
+Invite Eremite: [INVITE BOT](https://discord.com/api/oauth2/authorize?client_id=739487241469952000&permissions=8&scope=bot)
