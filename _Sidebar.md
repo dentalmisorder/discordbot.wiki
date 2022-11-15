@@ -9,7 +9,7 @@
 
 > !teapot
 
-> !travel
+> [!travel](https://github.com/dentalmisorder/discordbot/wiki/Travel#travel-gives-you-opportunity-to-travel-across-sumeru-and-get-rewards-each-hour-some-characters-can-boost-this-up-with-their-buffs-)
 
 > !setcharacter [CHARACTER NAME]
 
