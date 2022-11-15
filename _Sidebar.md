@@ -15,7 +15,7 @@
 
 > !pull or !pulls [AMOUNT]
 
-> !nsfw
+> [!nsfw](https://github.com/dentalmisorder/discordbot/wiki/NOT-SAFE-FOR-WORK!!#nsfw---basically-self-explanatory-but-i-will-describe-anyway-command-that-randomly-gives-u-not-safe-for-work-content-not-only-pictures-it-is-completely-random-so-yea-have-fun-right-now-it-only-gives-nsfw-content-related-to-genshin-sorry-there-is-no-pic-content-is-too-spicy-guoba-accidentally-ate-it)
 
 > !help
 
