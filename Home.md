@@ -1,5 +1,5 @@
 # Eremite Genshin Bot Wiki
-![](https://github.com/dentalmisorder/discordbot/blob/main/Discord%20Bot/bin/Debug/netcoreapp3.1/characters/akasha_banners/Electro%20Mage.png?raw=true)
+![Jeht](https://user-images.githubusercontent.com/62771181/201810591-728685c7-248c-47de-82ca-c0b2976fa3f7.png)
 ***
 
 Eremite is a general Genshin Impact bot for deep-stats and materials preparation for future characters. Also this bot known for Eremite Recruitment System which can provide you with FREE Welkin Moon (yes, it is free, and NO, you CANT get banned, it is made thru official Genshin Impact partners - Razor Gold).
