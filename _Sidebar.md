@@ -1,5 +1,5 @@
 ## COMMANDS
-> [!enroll [UID]](https://github.com/dentalmisorder/discordbot/wiki/Commands#whats-that-enroll-into-a-new-recruiting-system-where-you-apply-for-a-contract-and-go-out-for-weekly-commissions-to-get-rare-rewards-the-smartest-and-luckiest-one-will-get-welkin-moon-from-the-contractor)
+> [!enroll [UID]](https://github.com/dentalmisorder/discordbot/wiki/Enroll---Eremite-Recruit-System#whats-that-enroll-into-a-new-recruiting-system-where-you-apply-for-a-contract-and-go-out-for-weekly-commissions-to-get-rare-rewards-the-smartest-and-luckiest-one-will-get-welkin-moon-from-the-contractor)
 
 > [!materials [genshin character name]](https://github.com/dentalmisorder/discordbot/wiki/Materials)
 
