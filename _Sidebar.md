@@ -3,7 +3,7 @@
 
 > [!materials [genshin character name]](https://github.com/dentalmisorder/discordbot/wiki/Materials)
 
-> !stats [UID]
+> [!stats [UID]](https://github.com/dentalmisorder/discordbot/wiki/Your-genshin-stats,-party-artifacts-consts#stats-uid---takes-your-stats-on-a-whole-another-lvl-with-banner-preview-and-your-namecard-preview-also-if-you-dont-have-your-party-hidden-profile-you-can-dive-deeply-with-enkanetwork-and-see-more-detailed-stats)
 
 > !akasha or !profile
 
