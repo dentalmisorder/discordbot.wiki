@@ -25,4 +25,4 @@
 
 > !pullstop
 
-> !welkinwinners
+> [!welkinwinners](https://github.com/dentalmisorder/discordbot/wiki/Welkin-Previous-Winners#to-actually-know-you-won-the-welkin-besides-getting-into-genshin-and-see-it-directly-you-can-type-welkinwinners-and-see-the-last-3-or-more-people-with-drop-timestamp)
