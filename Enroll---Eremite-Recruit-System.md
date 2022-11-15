@@ -1,5 +1,8 @@
 > How to mention bot?: It's either a message starting with the "!” symbol or just @Eremite in the chat.
 
+> NOTE: NO, you CAN'T get banned, it is made thru official payment on [Razer Gold](https://gold.razer.com/global/en/gold/catalog/genshin-impact). Also, i can't hack u thru UID, bro, chill pls. It’s public information, everyone can see ur UID, CO-OP wouldn't exist without it
+
+
 Invite Bot:
 Need help with commissions? Lonely in the desert? [Invite @Eremite](https://discord.com/api/oauth2/authorize?client_id=739487241469952000&permissions=8&scope=bot) on a private expedition to Sumeru Oasis. c:
 
@@ -16,7 +19,6 @@ Need help with commissions? Lonely in the desert? [Invite @Eremite](https://disc
 Excited? Simply type !enroll [Your genshin UID] and thats all, each week on Saturday **@Eremite** will be thankful for helping with her weekly commissions and will gift random people a Welkin! [1 Welkin per usual user, 1 Welkin per user with VIP Queue (aquired by using Character buffs, characters only avaliable in !pull for primogems, after you get the character you might wanna !setcharacter [character name] and use !akasha to see profile with your current character buff), and every Guaranteed queue player will get a Welkin too (this one usually from Legendary character (10 stars)). 
 
 > Think its not legit? Check out [EremitesRecruitSystem.GetRandomWinner()](https://github.com/dentalmisorder/discordbot/blob/main/Discord%20Bot/Services/EremiteRecruitSystem.cs)
-
 
 @Eremite will send you DM in case you missed it:
 
