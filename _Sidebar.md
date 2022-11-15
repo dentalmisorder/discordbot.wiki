@@ -17,7 +17,7 @@
 
 > [!nsfw](https://github.com/dentalmisorder/discordbot/wiki/NOT-SAFE-FOR-WORK!!#nsfw---basically-self-explanatory-but-i-will-describe-anyway-command-that-randomly-gives-u-not-safe-for-work-content-not-only-pictures-it-is-completely-random-so-yea-have-fun-right-now-it-only-gives-nsfw-content-related-to-genshin-sorry-there-is-no-pic-content-is-too-spicy-guoba-accidentally-ate-it)
 
-> !help
+> [!help](https://github.com/dentalmisorder/discordbot/wiki/!Help#help---basic-command-to-see-all-the-commands-stop-it-get-some-help-you-can-do-help-materials---for-example-to-see-more-detailed-info-about-this-command)
 
 > !moratop
 
