@@ -32,6 +32,4 @@ All code is free to view or fork, so you can check by yourself. Also you can tak
 
 # Credits
 
-> ### [Dev Server (if u need any help)](https://discord.gg/4wTnnTbPgz)
-
 > Thanks to [Enka.Network](https://github.com/EnkaNetwork) for [API](https://github.com/EnkaNetwork/API-docs) provided, and [DevilTakoyaki](https://twitter.com/deviltakoyaki) for materials provided.
