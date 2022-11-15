@@ -11,9 +11,9 @@
 
 > [!travel](https://github.com/dentalmisorder/discordbot/wiki/Travel#travel-gives-you-opportunity-to-travel-across-sumeru-and-get-rewards-each-hour-some-characters-can-boost-this-up-with-their-buffs-)
 
-> !setcharacter [CHARACTER NAME]
+> [!setcharacter [CHARACTER NAME]](https://github.com/dentalmisorder/discordbot/wiki/Pull-and-Set-Main-Character#use-pull---to-wish-for-characters-and-get-gacha-inside-gacha-different-characters-provide-different-buffs-but-note-characters-provide-buff-only-if-he-is-equipped-setcharacter-character-name-otherwise-he-is-just-a-data-in-your-inventory)
 
-> !pull or !pulls [AMOUNT]
+> [!pull or !pulls [AMOUNT]](https://github.com/dentalmisorder/discordbot/wiki/Pull-and-Set-Main-Character#use-pull---to-wish-for-characters-and-get-gacha-inside-gacha-different-characters-provide-different-buffs-but-note-characters-provide-buff-only-if-he-is-equipped-setcharacter-character-name-otherwise-he-is-just-a-data-in-your-inventory)
 
 > [!nsfw](https://github.com/dentalmisorder/discordbot/wiki/NOT-SAFE-FOR-WORK!!#nsfw---basically-self-explanatory-but-i-will-describe-anyway-command-that-randomly-gives-u-not-safe-for-work-content-not-only-pictures-it-is-completely-random-so-yea-have-fun-right-now-it-only-gives-nsfw-content-related-to-genshin-sorry-there-is-no-pic-content-is-too-spicy-guoba-accidentally-ate-it)
 
