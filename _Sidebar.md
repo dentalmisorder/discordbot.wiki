@@ -7,7 +7,7 @@
 
 > [!akasha or !profile](https://github.com/dentalmisorder/discordbot/wiki/Akasha-Terminal-%7C-Profile#akasha-or-profile---will-take-you-to-your-own-customizable-profile-after-you-set-a-character-by-setcharacter-command-you-will-see-character-provided-buff-for-example-x2-primogems-or-guaranteed-welkin-on-next-saturday-and-your-banner-will-also-change)
 
-> !teapot
+> [!teapot](https://github.com/dentalmisorder/discordbot/wiki/Teapot#teapot---same-as-travel-but-works-only-once-a-day-with-higher-rewards-some-character-can-boost-this-value-up-with-their-buffs-only-if-it-set-as-main-character-eg-setcharacter-jeht)
 
 > [!travel](https://github.com/dentalmisorder/discordbot/wiki/Travel#travel-gives-you-opportunity-to-travel-across-sumeru-and-get-rewards-each-hour-some-characters-can-boost-this-up-with-their-buffs-)
 
