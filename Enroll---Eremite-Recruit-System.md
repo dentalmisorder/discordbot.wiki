@@ -12,7 +12,7 @@ Need help with commissions? Lonely in the desert? [Invite @Eremite](https://disc
 
 ![Eremites Recruit System](https://user-images.githubusercontent.com/62771181/201802951-e9ef9d03-11b7-4836-a5e3-a8befd598590.png)
 
-### What's that? !enroll into a new recruiting system where you apply for a contract and go out for weekly commissions to get rare rewards. The smartest and luckiest one will get Welkin Moon from the contractor.
+### What's that? !enroll [UID] into a new recruiting system where you apply for a contract and go out for weekly commissions to get rare rewards. The smartest and luckiest one will get Welkin Moon from the contractor.
 
 ![Welkin Moon](https://user-images.githubusercontent.com/62771181/201802609-c8e05bab-baec-4a2f-bb2b-1047790b4ecd.png)
 
