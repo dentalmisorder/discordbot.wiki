@@ -19,7 +19,7 @@
 
 > [!help](https://github.com/dentalmisorder/discordbot/wiki/!Help#help---basic-command-to-see-all-the-commands-stop-it-get-some-help-you-can-do-help-materials---for-example-to-see-more-detailed-info-about-this-command)
 
-> !moratop
+> [!moratop](https://github.com/dentalmisorder/discordbot/wiki/TOP-10-Users-by-Mora#moratop---let-people-know-whos-the-richest-guy-here)
 
 > !primostop
 
