@@ -23,6 +23,6 @@
 
 > !primostop
 
-> !pullstop
+> [!pullstop](https://github.com/dentalmisorder/discordbot/wiki/Who-is-pulling-for-me%3F#pullstop-to-check-who-used-the-most-primogems)
 
 > [!welkinwinners](https://github.com/dentalmisorder/discordbot/wiki/Welkin-Previous-Winners#to-actually-know-you-won-the-welkin-besides-getting-into-genshin-and-see-it-directly-you-can-type-welkinwinners-and-see-the-last-3-or-more-people-with-drop-timestamp)
