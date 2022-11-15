@@ -24,3 +24,5 @@
 > !primostop
 
 > !pullstop
+
+> !welkinwinners
