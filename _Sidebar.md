@@ -5,7 +5,7 @@
 
 > [!stats [UID]](https://github.com/dentalmisorder/discordbot/wiki/Your-genshin-stats,-party-artifacts-consts#stats-uid---takes-your-stats-on-a-whole-another-lvl-with-banner-preview-and-your-namecard-preview-also-if-you-dont-have-your-party-hidden-profile-you-can-dive-deeply-with-enkanetwork-and-see-more-detailed-stats)
 
-> !akasha or !profile
+> [!akasha or !profile](https://github.com/dentalmisorder/discordbot/wiki/Akasha-Terminal-%7C-Profile#akasha-or-profile---will-take-you-to-your-own-customizable-profile-after-you-set-a-character-by-setcharacter-command-you-will-see-character-provided-buff-for-example-x2-primogems-or-guaranteed-welkin-on-next-saturday-and-your-banner-will-also-change)
 
 > !teapot
 
