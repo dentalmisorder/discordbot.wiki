@@ -13,6 +13,8 @@ All code is free to view or fork, so you can check by yourself. Also you can tak
 
 > ### [Commands](https://github.com/dentalmisorder/discordbot/wiki/Enroll---Eremite-Recruit-System)
 
+> ### [Character List](https://github.com/dentalmisorder/discordbot/wiki/Character-List)
+
 > ### She is the only one current bot on Discord that gives you Welkin Moon for participating in events or as a gift for Enrollment system. Basically, be active - earn real money value game-content. Yes, it is completely FREE, and NO, its NOT bannable (payments thru Razer Gold, official Genshin Impact partners). [NOTE: !enroll is reset every week so you have a chance every week, it is all clear and transparent, we use EremiteRecruitSystem.GetRandomWinner() method to get winner.
 
 <a href="https://docs.google.com/document/d/1kO8hHnboGeMsSsdFOT-LwKPUa2rxmlWIGya-gj65amg/edit#heading=h.71uvhmg6cluw"><img src=https://github.com/dentalmisorder/discordbot/blob/main/Discord%20Bot/bin/Debug/netcoreapp3.1/eremites_recruit_system/banner_eremite_recruit_system.png></img></a>
